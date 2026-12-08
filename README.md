@@ -46,20 +46,20 @@ overlay, the way yours will.
 | Building and fixing | [Bug fixer](roles/bug-fixer.md) | Reproduces a reported bug, finds its root cause, fixes the cause (and its whole family), proves it in the real product and opens one PR. |
 | Building and fixing | [Flaky-test hunter](roles/flake-hunter.md) | Finds out why a test fails only sometimes (timing, load, order, shared state, the machine) and fixes the cause, so the test means something again. |
 | Building and fixing | [Merge integrator](roles/merge-integrator.md) | Brings a branch up to date with its base, resolves conflicts so both sides' intent survives, and proves the result builds and behaves, not only that git is happy. |
-| Building and fixing | CI and release engineer | *In progress* |
-| Building and fixing | Performance measurer | *In progress* |
+| Building and fixing | [CI and release engineer](roles/ci-release-engineer.md) | An agent that changes build workflows, packaging, signing and release steps so they are faster, safer and reproducible, and proves each change on a real run without ever releasing, merging or approving anything itself. |
+| Building and fixing | [Performance measurer](roles/perf-measurer.md) | An agent that measures speed, memory or size on a real machine with a real build, repeats the runs, and reports the spread and the conditions, not one flattering number. |
 | Judging | [Code reviewer](roles/code-reviewer.md) | A fresh, read-only agent that judges a change someone else wrote, for correctness and against the project's review checklist, and says what it could not confirm. |
 | Judging | [Outside-PR security reviewer](roles/security-reviewer.md) | A read-only reviewer for pull requests from people you don't know: it treats the code, the description and the comments as hostile until each line has been read, and it never runs the code on the host. |
 | Judging | [Claim verifier](roles/claim-verifier.md) | An agent that tests what a change or a report says by running the real thing, on a stated commit, next to the version without the change, and writes down exactly what it saw. |
 | Judging | [Code auditor](roles/auditor.md) | A read-only agent that examines one area (a subsystem, a risk, a body of history) from a stated angle and returns ranked, evidenced findings. No pull request. |
-| Testing for real | VM and lab operator | *In progress* |
-| Testing for real | Real-screen tester | *In progress* |
-| Testing for real | Screenshot taker | *In progress* |
-| Words and visuals | UI designer | *In progress* |
-| Words and visuals | Docs and website writer | *In progress* |
-| Words and visuals | Translator | *In progress* |
-| Words and visuals | Public-reply drafter | *In progress* |
-| Words and visuals | Video producer | *In progress* |
+| Testing for real | [VM and lab operator](roles/vm-lab-operator.md) | An agent that builds, restores and uses virtual machines, emulators and lab servers so a change can be tested on another system, and leaves every one of them exactly as it found it. |
+| Testing for real | [Real-screen tester](roles/real-screen-tester.md) | An agent that checks behaviour that only real mouse, keyboard and clipboard input can show, on the person's own computer, without ever acting on a window that isn't its own. |
+| Testing for real | [Screenshot taker](roles/shot-taker.md) | An agent that captures honest, neutral, consistent pictures and clips of the real product for pull requests, docs and public pages, and shows each change before and after. |
+| Words and visuals | [UI designer](roles/ui-designer.md) | Designs and refines how the product looks and feels: themes, icons, layouts, mockups, a whole platform's screens. It shows its work before it changes anything that cannot be undone. |
+| Words and visuals | [Docs and website writer](roles/docs-writer.md) | Writes and fixes README, guides, help pages, website text, changelog and roadmap so that every sentence is true today, in plain words, with nothing private in it. |
+| Words and visuals | [Translator](roles/translator.md) | Keeps the product's translations complete, correct and safe: machine rows marked, people's rows untouched, placeholders intact, generated files regenerated. |
+| Words and visuals | [Public-reply drafter](roles/reply-drafter.md) | Reads every thread, checks the facts against the code and the releases, and drafts the replies the owner would write. It drafts. The owner posts. |
+| Words and visuals | [Video producer](roles/media-producer.md) | Builds films, ads and their music so that each new version keeps everything good in the last one, is measured instead of guessed, and is checked by someone who did not build it. |
 | Finding out | Web researcher | *In progress* |
 | Finding out | Black-box spec observer | *In progress* |
 | Finding out | Issue triager | *In progress* |
