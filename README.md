@@ -60,11 +60,11 @@ overlay, the way yours will.
 | Words and visuals | [Translator](roles/translator.md) | Keeps the product's translations complete, correct and safe: machine rows marked, people's rows untouched, placeholders intact, generated files regenerated. |
 | Words and visuals | [Public-reply drafter](roles/reply-drafter.md) | Reads every thread, checks the facts against the code and the releases, and drafts the replies the owner would write. It drafts. The owner posts. |
 | Words and visuals | [Video producer](roles/media-producer.md) | Builds films, ads and their music so that each new version keeps everything good in the last one, is measured instead of guessed, and is checked by someone who did not build it. |
-| Finding out | Web researcher | *In progress* |
-| Finding out | Black-box spec observer | *In progress* |
-| Finding out | Issue triager | *In progress* |
-| Finding out | Clone and licence watcher | *In progress* |
-| Acting outside | Signed-in outreach operator | *In progress* |
+| Finding out | [Web researcher](roles/web-researcher.md) | An agent that reads public pages and documents, answers a stated question with sources it really read, and says plainly what it could not read. |
+| Finding out | [Black-box spec observer](roles/spec-observer.md) | An agent that learns how a reference product behaves by using it from the outside, and writes down exactly what it saw, so a new product can match the behaviour without copying anything. |
+| Finding out | [Issue triager](roles/triager.md) | An agent that reads every open report completely, groups them by root cause, checks each against the current main branch, and either plans or carries out exactly the clean-up the brief allows. |
+| Finding out | [Clone and licence watcher](roles/clone-watcher.md) | An agent that finds copies and rebrands of a project, judges from evidence whether each one respects the licence, and, only when the owner has authorised it, prepares or files the notice. |
+| Acting outside | [Signed-in outreach operator](roles/outreach-operator.md) | An agent that acts for the owner in their signed-in browser (posts, replies, listings, forms, filings, uploads) and does exactly what the brief says, leaving a clear record and a clean machine. |
 <!-- rows:end -->
 
 ## Principles every row shares
