@@ -114,6 +114,7 @@ The PR (or files) with its head, a table of what moved, the measured numbers wit
 - [ ] I touched only my files; images and unrelated generated files are untouched or reverted
 - [ ] Translations regenerated and built, or the report says they were not
 - [ ] I read the pages as a reader would: phone width, light and dark, a right-to-left language
+- [ ] Every Markdown file I changed was looked at as the host renders it (tables, lists, comments), not only as source: a hidden comment between a table's header and its rows breaks the table
 - [ ] Verified and Not verified lines are in the PR and the report
 
 ## Sources
