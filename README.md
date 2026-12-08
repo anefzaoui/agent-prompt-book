@@ -38,9 +38,9 @@ overlay, the way yours will.
 
 ## The rows
 
+<!-- rows:start -->
 | Group | Row | For |
 |---|---|---|
-<!-- rows:start -->
 | Coordinating | [Coordinator](roles/coordinator.md) | The session that plans the work, writes the briefs, starts the agents, checks what comes back and decides what merges. This row is also the front page of the book: every other row assumes a coordinator who follows it. |
 | Building and fixing | [Feature builder](roles/feature-builder.md) | Builds one new feature or planned change in its own checkout, follows the project's rules end to end, and hands back a PR that proves it works. |
 | Building and fixing | [Bug fixer](roles/bug-fixer.md) | Reproduces a reported bug, finds its root cause, fixes the cause (and its whole family), proves it in the real product and opens one PR. |
@@ -65,6 +65,7 @@ overlay, the way yours will.
 | Finding out | [Issue triager](roles/triager.md) | An agent that reads every open report completely, groups them by root cause, checks each against the current main branch, and either plans or carries out exactly the clean-up the brief allows. |
 | Finding out | [Clone and licence watcher](roles/clone-watcher.md) | An agent that finds copies and rebrands of a project, judges from evidence whether each one respects the licence, and, only when the owner has authorised it, prepares or files the notice. |
 | Acting outside | [Signed-in outreach operator](roles/outreach-operator.md) | An agent that acts for the owner in their signed-in browser (posts, replies, listings, forms, filings, uploads) and does exactly what the brief says, leaving a clear record and a clean machine. |
+
 <!-- rows:end -->
 
 ## Principles every row shares
